@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #c47e35;
+}
+
+/* BANNER */
+.banner {
+    height: 60vh;
+    background-image: url("https://www.melhoresdestinos.com.br/wp-content/uploads/2017/06/foz-do-iguacu-cataratas-e1526566331277.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-text {
+    color: white;
+    font-size: 38px;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 60px 30px;
+    background: #fff;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.secao h2 {
+    margin-bottom: 20px;
+    color: #c47e35;
+}
+
+/* BOTÃO VOLTAR AO TOPO */
+.voltar-topo {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #c47e35;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.voltar-topo:hover {
+    background: #a5682c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
